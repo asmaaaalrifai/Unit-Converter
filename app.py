@@ -91,7 +91,14 @@ st.markdown(
     unsafe_allow_html=True
 )
 st.markdown(
-    f"<p style='text-align:center;color:#56845c;'>{subtitle}</p>",
+    "<h3 style='text-align:center;color:#286B35;'>"
+    "FUTURE WINDOWS INTERNATIONAL SCHOOL"
+    "</h3>",
+    unsafe_allow_html=True
+)
+
+st.markdown(
+    f"<h1 style='text-align:center;'>🌿 {title}</h1>",
     unsafe_allow_html=True
 )
 st.divider()
